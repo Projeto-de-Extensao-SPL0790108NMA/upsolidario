@@ -5,7 +5,7 @@
 [![Tecnologia](https://img.shields.io/badge/backend-Python%20%7C%20Django-blueviolet)](https://www.djangoproject.com/)
 [![Hospedagem](https://img.shields.io/badge/hospedagem-Fly.io-important)](https://fly.io/)
 
-[cite_start]O **Up Solidário** é um marketplace social que conecta ONGs, instituições sociais e doadores através de uma plataforma gamificada e transparente[cite: 291]. [cite_start]O projeto visa resolver o problema da falta de confiança no setor de doações, oferecendo um ecossistema onde o impacto de cada contribuição é visível e o ato de doar é transformado numa experiência recompensadora e contínua[cite: 359, 362].
+O **Up Solidário** é um marketplace social que conecta ONGs, instituições sociais e doadores através de uma plataforma gamificada e transparente. O projeto visa resolver o problema da falta de confiança no setor de doações, oferecendo um ecossistema onde o impacto de cada contribuição é visível e o ato de doar é transformado numa experiência recompensadora e contínua.
 
 Este repositório contém o código-fonte do **backend** da aplicação, construído como uma API RESTful.
 
