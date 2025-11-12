@@ -3,7 +3,7 @@
 [![Status do Build](https://img.shields.io/badge/build-passing-brightgreen)](https://www.upsolidario.com.br/)
 [![Licença](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Tecnologia](https://img.shields.io/badge/backend-Python%20%7C%20Django-blueviolet)](https://www.djangoproject.com/)
-[![Hospedagem](https://img.shields.io/badge/hospedagem-Fly.io-important)](https://fly.io/)
+[![Hospedagem]
 
 O **Up Solidário** é um marketplace social que conecta ONGs, instituições sociais e doadores através de uma plataforma gamificada e transparente. O projeto visa resolver o problema da falta de confiança no setor de doações, oferecendo um ecossistema onde o impacto de cada contribuição é visível e o ato de doar é transformado numa experiência recompensadora e contínua.
 
@@ -121,7 +121,6 @@ Este projeto foi construído com um conjunto de tecnologias modernas e robustas,
 * **DevOps & Hospedagem:**
     * **Containerização:** Docker
     * **Servidor de Produção:** Gunicorn
-    * **Plataforma de Deploy:** Fly.io
 * **Integrações & Ferramentas:**
     * **Pagamentos:** Stripe (com Webhooks)
     * **Documentação de API:** drf-spectacular (Swagger UI / ReDoc)
